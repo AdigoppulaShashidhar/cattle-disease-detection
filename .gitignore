@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.log
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project Specific
+web_app/backend/uploads/*
+!web_app/backend/uploads/.gitkeep
+web_app/backend/*.db
+web_app/backend/cattle_app*.db
+reports/
+output/
+*.pt
+!models/*.pt
+
+# Node
+web_app/frontend/node_modules/
+web_app/frontend/dist/
+web_app/frontend/build/
+web_app/frontend/.env.local
+web_app/frontend/.env.production
+
+# Datasets (large files)
+*.zip
+Lumpy Skin Images Dataset/
+lumpy and foot and mouth dataset/
+cattle diseases.v2i.yolov8/
+cow and mastitis detection.v*/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+.cache/
+
+# OS
+Thumbs.db
+.DS_Store
