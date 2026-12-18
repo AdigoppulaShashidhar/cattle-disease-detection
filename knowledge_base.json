@@ -1,0 +1,182 @@
+{
+    "diseases": {
+        "Lumpy Skin Disease": {
+            "description": "A viral disease affecting cattle, characterized by nodular skin lesions",
+            "risk_levels": {
+                "high": {
+                    "confidence_threshold": 0.75,
+                    "severity": "High",
+                    "urgency": "Immediate veterinary consultation required"
+                },
+                "medium": {
+                    "confidence_threshold": 0.50,
+                    "severity": "Medium",
+                    "urgency": "Veterinary consultation recommended within 24-48 hours"
+                },
+                "low": {
+                    "confidence_threshold": 0.0,
+                    "severity": "Low",
+                    "urgency": "Monitor closely and consult veterinarian if symptoms persist"
+                }
+            },
+            "general_care": [
+                "Isolate the affected animal from the herd to prevent spread",
+                "Ensure the animal has access to clean, fresh water at all times",
+                "Provide soft, easily digestible feed to maintain nutrition",
+                "Keep the animal in a shaded, well-ventilated area",
+                "Implement strict insect control measures (flies, mosquitoes)",
+                "Maintain clean and dry housing conditions",
+                "Monitor body temperature and appetite daily",
+                "Avoid stress to the animal"
+            ],
+            "prevention": [
+                "Vaccination programs as recommended by veterinarian",
+                "Vector control (insect repellents, fly traps)",
+                "Quarantine new animals before introducing to herd",
+                "Regular health monitoring and early detection"
+            ],
+            "warning_signs": [
+                "Fever (above 40°C/104°F)",
+                "Loss of appetite",
+                "Reduced milk production",
+                "Difficulty breathing",
+                "Secondary bacterial infections",
+                "Severe weight loss"
+            ]
+        },
+        "Foot and Mouth Disease": {
+            "description": "Highly contagious viral disease affecting cloven-hoofed animals",
+            "risk_levels": {
+                "high": {
+                    "confidence_threshold": 0.75,
+                    "severity": "High",
+                    "urgency": "EMERGENCY - Immediate veterinary and regulatory authority notification required"
+                },
+                "medium": {
+                    "confidence_threshold": 0.50,
+                    "severity": "Medium",
+                    "urgency": "Urgent veterinary consultation required within hours"
+                },
+                "low": {
+                    "confidence_threshold": 0.0,
+                    "severity": "Low",
+                    "urgency": "Veterinary consultation recommended"
+                }
+            },
+            "general_care": [
+                "IMMEDIATELY isolate the animal - this is a notifiable disease",
+                "Contact local veterinary and agricultural authorities",
+                "Restrict all animal movement on and off the property",
+                "Provide soft, palatable feed that requires minimal chewing",
+                "Ensure constant access to clean water",
+                "Keep animals in clean, dry, soft bedding areas",
+                "Avoid unnecessary handling or movement of affected animals",
+                "Implement strict biosecurity measures for all farm personnel"
+            ],
+            "prevention": [
+                "Vaccination (where permitted by regulations)",
+                "Strict biosecurity protocols",
+                "Quarantine of new animals (minimum 21 days)",
+                "Control of animal and vehicle movements",
+                "Regular disinfection of equipment and facilities"
+            ],
+            "warning_signs": [
+                "Excessive salivation and drooling",
+                "Lameness and reluctance to move",
+                "Blisters in mouth, on tongue, teats, or feet",
+                "High fever (40-41°C/104-106°F)",
+                "Severe drop in milk production",
+                "Smacking lips or grinding teeth (pain indicators)"
+            ]
+        },
+        "Healthy": {
+            "description": "No disease detected - animal appears healthy",
+            "risk_levels": {
+                "high": {
+                    "confidence_threshold": 0.90,
+                    "severity": "None",
+                    "urgency": "Continue routine health monitoring"
+                },
+                "medium": {
+                    "confidence_threshold": 0.70,
+                    "severity": "None",
+                    "urgency": "Continue monitoring - consider veterinary check-up if any symptoms appear"
+                },
+                "low": {
+                    "confidence_threshold": 0.0,
+                    "severity": "Uncertain",
+                    "urgency": "Uncertain classification - veterinary examination recommended for confirmation"
+                }
+            },
+            "general_care": [
+                "Maintain regular feeding schedule with balanced nutrition",
+                "Ensure continuous access to clean, fresh water",
+                "Provide adequate shelter and comfortable resting areas",
+                "Continue routine health monitoring and observations",
+                "Maintain vaccination schedule as per veterinary recommendations",
+                "Regular hoof trimming and grooming",
+                "Monitor for any changes in behavior, appetite, or milk production"
+            ],
+            "prevention": [
+                "Regular veterinary check-ups (at least annually)",
+                "Up-to-date vaccination programs",
+                "Proper nutrition and mineral supplementation",
+                "Clean and hygienic housing conditions",
+                "Parasite control programs",
+                "Biosecurity measures for new animals"
+            ],
+            "warning_signs": [
+                "Any sudden change in behavior or appetite",
+                "Unusual discharge from eyes, nose, or other body parts",
+                "Changes in milk production or quality",
+                "Lameness or difficulty moving",
+                "Skin lesions or abnormal swellings",
+                "Persistent coughing or labored breathing"
+            ]
+        }
+    },
+    "general_disclaimer": "⚠️ IMPORTANT MEDICAL DISCLAIMER: This system is an AI-based decision support tool designed to assist in preliminary assessment only. It is NOT a substitute for professional veterinary diagnosis and treatment. Always consult a licensed veterinarian for accurate diagnosis, treatment plans, and medication prescriptions. Never administer medications without veterinary guidance. In case of emergency, contact your veterinarian or emergency animal hospital immediately.",
+    "ethical_guidelines": {
+        "no_prescription": "This system does NOT prescribe medications or dosages",
+        "no_diagnosis_claim": "This system provides preliminary assessment only, not definitive diagnosis",
+        "veterinary_consultation": "Professional veterinary consultation is always recommended",
+        "emergency_protocol": "In emergencies, contact veterinary services immediately"
+    },
+    "confidence_interpretation": {
+        "very_high": {
+            "range": [
+                0.90,
+                1.00
+            ],
+            "interpretation": "Very High Confidence - Strong indication of detected condition"
+        },
+        "high": {
+            "range": [
+                0.75,
+                0.90
+            ],
+            "interpretation": "High Confidence - Likely indication of detected condition"
+        },
+        "medium": {
+            "range": [
+                0.50,
+                0.75
+            ],
+            "interpretation": "Medium Confidence - Possible indication, veterinary confirmation needed"
+        },
+        "low": {
+            "range": [
+                0.30,
+                0.50
+            ],
+            "interpretation": "Low Confidence - Uncertain, professional examination strongly recommended"
+        },
+        "very_low": {
+            "range": [
+                0.00,
+                0.30
+            ],
+            "interpretation": "Very Low Confidence - Highly uncertain, immediate veterinary consultation required"
+        }
+    }
+}
